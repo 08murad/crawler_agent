@@ -244,10 +244,10 @@ From the project root, execute the application's configured entry point.
 For a project configured to start from `main.py`:
 
 ```bash
-python main.py
+python main.py https://megamind-ai.earth/
 ```
 
-The crawler will use its configured starting URL and crawl limits.
+The crawler uses the given URL with the configured starting parameters and crawl limits.
 
 Make sure the starting URL and database configuration are set correctly before running.
 
