@@ -171,13 +171,7 @@ The exact installed PDF and vector database dependencies should be confirmed in 
 
 ```bash
 git clone <repository-url>
-cd prime_ai_assistant
-```
-
-Alternatively, navigate to your existing project directory:
-
-```bash
-cd F:\MegaMind\MegaMind_source_code\prime_ai_assistant
+cd crawler_agent
 ```
 
 ### Step 2: Create a virtual environment
